@@ -1,0 +1,11 @@
+Many AEC firms now answer cybersecurity questionnaires from clients, primes and insurers built on the NIST Cybersecurity Framework. On August 19, 2026, NIST released an initial public draft, SP 1353, a quick-start guide for using AI in CSF analysis and reporting.
+
+The draft offers structured AI prompts for three notional use cases: a governance review, drafting a Current State Profile, and drafting a Target State Profile. NIST states the examples are not prescriptive assessment or assurance methodologies, and the comment period closed October 15, 2026.
+
+We read that as a useful boundary. AI can speed up the first draft of a security response, while a named person still reviews and signs what goes to the client.
+
+What security work does your firm let AI draft, and who signs off on it?
+
+For more information check our website.
+
+#AEC #Cybersecurity #AIforAEC
