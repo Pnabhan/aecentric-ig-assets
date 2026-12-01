@@ -1,0 +1,11 @@
+NIOSH published a Science Bulletin on October 7, 2026, "Safety in Construction Robotics," that recommends tracking leading indicators before a robot is involved in an incident. Its examples include near misses between workers and robots, emergency stop activations, manual overrides or unexpected autonomous disengagements, sensor faults, maintenance on safety systems, and unauthorized entry into robot work areas.
+
+NIOSH also points to Prevention through Design and task-specific risk assessments before deployment.
+
+We think this is a useful checklist for any firm planning a robotics or camera-based pilot on site. Most incident and near-miss forms were not built with these events in mind, and it is easier to add the fields before the pilot than after the first surprise.
+
+Does your safety reporting have a place to log a robot's sensor fault or override?
+
+For more information check our website.
+
+#Construction #ConstructionSafety #AIforAEC
