@@ -1,0 +1,11 @@
+The ACEC Research Institute's Beyond the Hour study, published October 26, 2026, asked engineering firms where they use AI. Among surveyed firms using AI, proposal and bid assembly made up 26% of reported applications and information synthesis 22%.
+
+Those are shares of applications rather than shares of firms, and the study does not break out design or analysis uses. Still, the pattern is clear: AI is showing up first in the repetitive work around engineering, not in the engineering itself.
+
+For firms getting started, that points to a practical first step. Pick one pursuit or document task your team repeats every week, try AI on the first draft, and measure the hours before and after.
+
+Where has AI shown up first in your firm's work?
+
+For more information check our website.
+
+#AEC #Engineering #AIforAEC
