@@ -1,0 +1,11 @@
+28% of U.S. AEC firms have moved AI into production, and just 7% have embedded it across multiple core workflows, according to Bluebeam's AEC Technology Outlook 2027. High implementation cost was the most cited barrier to scaling, named by 50% of firms. That share was the same for firms that scaled AI and firms still in pilots.
+
+If cost shows up equally on both sides, cost is not what separates them. Among firms that reached production, the most cited factor was integration with existing systems and tools, at 47%. For an AEC firm, that points to starting where the data already lives: the document platform, the project management system, the files the team opens every day.
+
+Source: Bluebeam, released October 13, 2026. Online survey of 750 U.S. AEC technology decision-makers, conducted by Hanover Research in July 2026. Barrier figures are based on subsets of the sample.
+
+What moved your firm's first AI pilot into daily use, or what is holding it back?
+
+Full breakdown at the link in bio. For more information, contact AECentric directly.
+
+#AEC #AIforAEC #ArchitectureEngineering #ConstructionTech #AECentric
