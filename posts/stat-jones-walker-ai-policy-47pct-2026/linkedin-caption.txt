@@ -1,0 +1,9 @@
+47% of U.S. construction firms have a formal, written AI use policy, and only 18% call theirs comprehensive, according to Jones Walker's 2026 Construction AI & Cybersecurity Survey. 92% of respondents are very or extremely concerned that AI tools could expose confidential information. 41% have formal controls to prevent it.
+
+The concern is there. The paperwork is not. A first policy for an AEC firm can fit on one page: which tools are approved, what client and project data stays out of them, who reviews AI output before it goes to a client, and who to ask when something is unclear.
+
+Source: Jones Walker LLP, released December 1, 2026. Survey of 125 U.S. construction executives and managers, including contractors, design-build firms and architects and engineers, conducted in July 2026. A small sample, so read it as a signal, not a census.
+
+Does your firm have its AI rules in writing yet?
+
+#AEC #AIforAEC #ConstructionTech
