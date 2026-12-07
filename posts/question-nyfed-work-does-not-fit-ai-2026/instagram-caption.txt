@@ -1,0 +1,11 @@
+About half of firms in the New York region that are not using AI told the New York Fed the type of work they do does not lend itself to it. Roughly a quarter said AI is not good enough yet. Cost was among the least cited reasons.
+
+In AEC, "our work is different" is often true for the design itself and less true for the work around it: proposals, meeting notes, specification checks, report first drafts and RFI logs. Testing one of those for a month is usually enough to find out.
+
+Source: Federal Reserve Bank of New York, Regional Business Surveys of firms in New York and Northern New Jersey, August 2026, published in Liberty Street Economics, September 2026.
+
+Which task at your firm has nobody tried AI on yet?
+
+Full breakdown at the link in bio. For more information, contact AECentric directly.
+
+#AEC #AIforAEC #ArchitectureEngineering #ConstructionTech #AECentric
