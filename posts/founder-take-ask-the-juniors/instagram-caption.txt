@@ -1,0 +1,13 @@
+Ask your juniors what to automate first.
+
+They are the ones formatting the reports, rebuilding the same tables and chasing the same RFI log every week. They know where the hours actually go, and many of them are already using AI tools on their own time.
+
+The risk is that they do it quietly, with tools nobody approved. The better move is to give them a sanctioned way to show you: an approved tool, a rule about what project data stays out, and fifteen minutes at the next team meeting to demo what worked.
+
+Leaders set the direction. The people closest to the work usually know where to start.
+
+Who on your team would you ask first?
+
+For more information, contact AECentric directly.
+
+#AEC #AIforAEC #Engineering #Architecture #AECentric
