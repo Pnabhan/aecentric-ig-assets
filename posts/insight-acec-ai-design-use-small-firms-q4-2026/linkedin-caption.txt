@@ -1,0 +1,11 @@
+81% of engineering firms have implemented AI in some capacity in engineering design and consulting, up 14 points from a year earlier, according to the ACEC Research Institute. The gap by size is wide: 3% of larger firms are not using AI in any related capacity, compared with 41% of smaller firms.
+
+Smaller firms do not need an enterprise program to close that gap. Pick one design-side task your engineers already check line by line, such as spec cleanup or calc report formatting, pilot AI there for 30 days, keep the licensed reviewer in charge, and log the hours before and after.
+
+Source: ACEC Research Institute, Engineering Business Sentiment Q4 2026, released November 18, 2026. 643 completed surveys from ACEC member firms, fielded October 13 to 28, 2026.
+
+If your firm is one of the 41%, what is holding the first pilot back?
+
+For more information check our website.
+
+#AEC #Engineering #AIforAEC
