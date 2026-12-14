@@ -1,0 +1,9 @@
+61% of service firms in the New York region reported using AI in 2026, up from 40% in 2025 and 25% in 2024, according to the New York Fed's regional business surveys. Among the firms using it, the median share of workers using AI was 17%.
+
+Adoption has spread fast, but inside most firms it still sits with a few people. The New York Fed also found that three-quarters of service firms describe their AI investment as minimal to modest, and that existing workers are much more likely to be retrained than replaced. For an AEC firm, the next step after buying a tool is getting it into the hands of the people who produce the work, with training on their real projects.
+
+Source: Federal Reserve Bank of New York, Regional Business Surveys of firms in New York and Northern New Jersey, August 2026, published in Liberty Street Economics, September 2026. Firms that used AI only for information search were not counted as users.
+
+How many people at your firm use AI every week?
+
+#AEC #AIforAEC #ConstructionTech
