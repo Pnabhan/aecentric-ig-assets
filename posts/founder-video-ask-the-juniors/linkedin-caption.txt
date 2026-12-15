@@ -1,8 +1,8 @@
-A short one from me this week.
+Trying something new: a short video version of one of my takes.
 
-If your firm is wondering where AI should start, the people formatting the reports and chasing the RFI log already know. They can point to the hours. Give them an approved tool, a clear rule on what project data stays out, and a few minutes at the next team meeting to show what worked.
+The question I hear most from firm leaders is where to start with AI. My answer is usually inside the building already. The people closest to the daily work can tell you which hours feel wasted, and they are often the first to test a tool on their own time. Make it easy for them to share what they found, with guardrails, and let that set the first pilot.
 
-Who on your team would you ask first?
+Where did your firm's first good AI idea come from?
 
 Made with an AI avatar of Peter, from a script he wrote and approved.
 
