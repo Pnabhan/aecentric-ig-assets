@@ -1,10 +1,10 @@
-25% of U.S. construction firms provide regular, structured training on appropriate AI use, according to Jones Walker's 2026 Construction AI & Cybersecurity Survey. 61% train ad hoc, and 9% provide no training at all.
+Only one in four construction firms trains its people on AI on a regular schedule. In Jones Walker's survey of 125 U.S. construction executives and managers, 25% provide regular, structured training on appropriate AI use, 61% train as questions come up, and 9% offer none.
 
-When nobody has said which tools are approved, people pick their own, and project or client information ends up wherever they pasted it. A short list of approved tools, a plain rule about what data stays out, and one session showing both on a real project go a long way.
+Training as questions come up tends to mean each person picks their own tools and their own rules. A short, repeatable session fixes most of that: here are the tools we use, here is what never goes into them, here is who to ask.
 
-Source: Jones Walker LLP, released December 1, 2026. Survey of 125 U.S. construction executives and managers, including contractors, design-build firms and architects and engineers, conducted in July 2026.
+Jones Walker LLP, 2026 Construction AI & Cybersecurity Survey, released December 1, 2026; fieldwork in July 2026.
 
-Could everyone at your firm name the AI tools they are allowed to use?
+Do your people know which AI tools are approved?
 
 Full breakdown at the link in bio. For more information, contact AECentric directly.
 
