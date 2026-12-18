@@ -1,9 +1,9 @@
-18.2% of U.S. construction businesses told the Census Bureau their employees used generative AI for work in the past two weeks. In professional, scientific and technical services, which include engineering and architecture, the share was 46.0%.
+Fewer than one in five U.S. construction businesses, 18.0%, say their employees used generative AI for work in the past two weeks. Among professional, scientific and technical services firms, the group that includes engineering and architecture, it is 47.0%.
 
-The design side of AEC is already well ahead of the build side. That gap matters on every project where both meet: RFIs, submittals and change orders move between teams working at very different speeds. Closing it starts with one shared workflow both sides use.
+Design-side firms are more than twice as likely to report it as the builders they hand drawings to. Every RFI, submittal and change order crosses that line. Firms on either side can close part of the gap by agreeing on one shared use, such as drafting RFI responses or summarizing submittal comments, and running it together on a live project.
 
-Source: U.S. Census Bureau, Business Trends and Outlook Survey, published December 3, 2026, collected November 16 to 29. Shares of U.S. employer businesses. Census now words the question as "Generative Super Intelligence (formerly AI)".
+Census Bureau Business Trends and Outlook Survey, released December 17, 2026, covering November 30 to December 13. Shares of U.S. employer businesses.
 
-Where does AI show up between your design and construction teams?
+Where would a shared AI workflow help most between your design and field teams?
 
 #AEC #AIforAEC #ConstructionTech
