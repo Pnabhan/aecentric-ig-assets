@@ -1,0 +1,13 @@
+The Federal Reserve Board estimates that outstanding public debt related to advanced computing passed $1.1 trillion as of October 2026. Its November Financial Stability Report also describes how much of the data center buildout is financed: hyperscalers sign long-term leases with third-party developers, and the developers use those leases to borrow for construction.
+
+That structure matters to the engineers and contractors on these jobs. The name on the building is often not the name on your contract. Before signing on a data center pursuit, confirm who you are actually contracting with, then read the payment terms, retainage and lien rights with that party in mind.
+
+The Fed counts public debt only and notes that private credit makes the full total harder to measure. This is a description of how the buildout is funded, not a forecast of losses.
+
+Source: Federal Reserve Board, Financial Stability Report, November 13, 2026.
+
+Does your firm know who pays the invoice on its data center work?
+
+Full breakdown at the link in bio. For more information, contact AECentric directly.
+
+#AEC #DataCenters #ArchitectureEngineering #Construction #AECentric
