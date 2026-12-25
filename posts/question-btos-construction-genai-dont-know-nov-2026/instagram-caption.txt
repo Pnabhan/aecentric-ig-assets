@@ -1,11 +1,11 @@
-13.2% of U.S. construction businesses told the Census Bureau they do not know whether their employees used generative AI for work in the past two weeks. 18.2% said yes and 68.6% said no.
+When the Census Bureau asked U.S. construction businesses whether their employees had used generative AI for work in the past two weeks, 13.0% answered that they did not know.
 
-If leadership is not sure, the tools are probably in use somewhere already, on personal accounts and with project data nobody approved. The fix is not a ban. It is a short list of approved tools, a plain rule about what data stays out, and a quick way for people to say what they are using.
+That answer usually means the tools are already in use somewhere, on personal accounts, with project data nobody signed off on. A ban rarely fixes it. What helps is a short list of approved tools, one plain rule about which project data stays out, and an easy way for people to say what they already use.
 
-Source: U.S. Census Bureau, Business Trends and Outlook Survey, published December 3, 2026, collected November 16 to 29. Shares of U.S. employer businesses. Census now words the question as "Generative Super Intelligence (formerly AI)".
+Source: U.S. Census Bureau, Business Trends and Outlook Survey, released December 17, 2026, collected November 30 to December 13. Shares of U.S. employer businesses in construction; 18.0% said yes and 69.0% said no.
 
 Could you list every AI tool your team used last week?
 
 Full breakdown at the link in bio. For more information, contact AECentric directly.
 
-#AEC #AIforAEC #ArchitectureEngineering #ConstructionTech #AECentric
+#AEC #AIforAEC #Construction #ConstructionTech #AECentric
