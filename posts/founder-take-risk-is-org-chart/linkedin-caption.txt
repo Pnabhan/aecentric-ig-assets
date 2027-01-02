@@ -1,0 +1,11 @@
+AI risk shows up on the org chart, not the server.
+
+When an AI rollout goes wrong at a design firm, the tool is rarely the thing that failed. What fails is simpler: nobody owned the workflow, nobody was assigned to review the output, and nobody was clear on who signs before it goes to a client.
+
+None of those answers live in the IT budget. They live with the principals and project leads who already own quality on every other deliverable. I would rather see a firm name one owner and one reviewer for each AI use than buy another tool to manage the risk.
+
+Who signs off on AI output at your firm today?
+
+For more information check our website.
+
+#AEC #Engineering #AIforAEC
